@@ -1,0 +1,49 @@
+{
+    "e82cf9aa21698ab2": {
+        "name": "README.md",
+        "path": "e82cf9aa21698ab2",
+        "mode": "forever",
+        "time": 1796455531,
+        "type": "time",
+        "duration": 0,
+        "used": false,
+        "password": null,
+        "link": "https://xingma.hyperphp.com/DropzoneFileSharing-V.3.4/?lang=en&t=e82cf9aa21698ab2",
+        "uploader_email": "",
+        "recipient_email": [],
+        "verified": false,
+        "upload_user": null,
+        "downloads": 4,
+        "last_download": 1796458172
+    },
+    "f14912b21cb0bf44": {
+        "name": "LICENSE",
+        "path": "LICENSE_20261205",
+        "mode": "1d",
+        "time": 1796459525,
+        "type": "time",
+        "duration": 86400,
+        "used": false,
+        "password": null,
+        "link": "https://xingma.hyperphp.com/DropzoneFileSharing-V.3.4/?lang=en&t=f14912b21cb0bf44",
+        "uploader_email": "",
+        "recipient_email": [],
+        "verified": false,
+        "upload_user": "useone"
+    },
+    "392d7a2cc6b9b580": {
+        "name": "Dockerfile",
+        "path": "Dockerfile_20261205",
+        "mode": "1d",
+        "time": 1796461375,
+        "type": "time",
+        "duration": 86400,
+        "used": false,
+        "password": null,
+        "link": "https://xingma.hyperphp.com/DropzoneFileSharing-V.3.4/?lang=en&t=392d7a2cc6b9b580",
+        "uploader_email": "",
+        "recipient_email": [],
+        "verified": false,
+        "upload_user": "useone"
+    }
+}
